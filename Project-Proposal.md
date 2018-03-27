@@ -6,7 +6,7 @@ You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job 
 # Game Details
 The player will start the game on the "Start" screen where there will be options to start a new game, load a previous game, read the "How To Play" section, or look at the credits. The new game selection will bring the player to a second screen where they will need to select the difficulty level before pressing the start button.
 
-The game screen will be centered on the player's simulated space ship which will be controlled using a mouse to steer the ship and aim/fire its weapon, and keyboard to control vertical and horizontal movement. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
+The game screen will be centered on the player's simulated space ship which will be controlled using a keyboard to control ship movement and attacks. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
 Scoring will work as follows:
 - (Constant1 * numberOfBasesDestroyed + Constant2 * numberOfShipsDestroyed + Constant3 * numberOfLivesRemaining)/timeTakenToCompleteLevel
@@ -25,6 +25,8 @@ Each level of gameplay will provide the player with several randomly placed enem
 # Features
 
 ## C-level
+- Game is inherently live: see B-level
+## B-Level
 - Title Screen
 - About Screen
 - Scoring
@@ -33,15 +35,13 @@ Each level of gameplay will provide the player with several randomly placed enem
 - Cheat mode
 - Help screen
 - Game save/load
-- Basic gameplay
 - Game timer
-## B-Level
 - Real-time gameplay: allow the player to interact with the game in real-time, live gameplay
 - Wandering obstacles that the player can crash into/must try to avoid
-- "Edgeless" world map: allow the player to move in any direction without crashing into an edge, but instead wrap the world so that the player can continue moving in one direction ad infinitum.
+- Basic keyboard only controls
 ## A-Level
 - Multiple levels: The game will have at least 3 levels for the player to progress through
+- "Edgeless" world map: allow the player to move in any direction without crashing into an edge, but instead wrap the world so that the player can continue moving in one direction ad infinitum.
 ## Bonus
-- Networked multiplayer functionality: enable the game to handle multiple players
-
+- Inclusion of mouse controls
 
