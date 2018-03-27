@@ -1,5 +1,5 @@
 # Project Proposal
-You are Frontier Fighter for the United Space Defence Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defence is an aggressive offence, and you are that offence. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
+You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defense is an aggressive offense, and you are that offense. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
 
 "Ship Battles" is a science-fiction themed top-down shooting game. "Top-down" means that the player will view the gaming world of Ship Battles from a directly overhead perspective. The player will control a ship on screen which can be used to explore the game world and attempt to destroy enemy ships and bases in order to progress to higher levels. 
 
