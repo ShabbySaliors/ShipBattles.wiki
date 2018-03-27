@@ -11,8 +11,6 @@ The game screen will be centered on the player's simulated space ship which will
 # Sketch of Gamescreen
 (insert image here)
 
-Use GitHub to host the source code and documentation (see Team Setup)
-
 # Technical Aspects
 - Platform: Windows 10
 - Tools: GUI interface built using C#
