@@ -1,4 +1,4 @@
-#Rusty Ranta's Journal
+# Rusty Ranta's Journal
 
 | Date | Tasks Accomplished | Time Spent (hours) |
 |---------------|----------------|---------------|
