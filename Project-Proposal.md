@@ -1,30 +1,40 @@
 # Project Proposal
+You are Frontier Fighter for the United Space Defence Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defence is an aggressive offence, and you are that offence. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
+
 "Ship Battles" is a science-fiction themed top-down shooting game. "Top-down" means that the player will view the gaming world of Ship Battles from a directly overhead perspective. The player will control a ship on screen which can be used to explore the game world and attempt to destroy enemy ships and bases in order to progress to higher levels. 
 
 # Game Details
-Provide a details section that describes how the game will be played, how scoring will work, how the levels will be organized, etc. The more detail the better, within the overall space constraints.
+The player will start the game on the "Start" screen where there will be options to start a new game, load a previous game, read the "How To Play" section, or look at the credits. The new game selection will bring the player to a second screen where they will need to select the difficulty level before pressing the start button.
+
+The game screen will be centered on the player's simulated space ship which will be controlled using a mouse to steer the ship and aim/fire its weapon, and keyboard to control vertical and horizontal movement. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
 # Sketch of Gamescreen
 (insert image here)
 
+Use GitHub to host the source code and documentation (see Team Setup)
+
+# Technical Aspects
+- Platform: Windows 10
+- Tools: GUI interface built using C#
+- Resolution: 1440x900
+
 # Features
 
 ## C-level
-- Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
-- About Screen: programmer credits
-- Scoring: have a way for the user to achieve a score, and maintain a list of top scorers displayed on a high score screen
-- Difficulty Levels: the game should have levels of difficulty; allow the user to set the difficulty level
-- Sound Effects: the game should have appropriate sounds
-- Cheat mode: critical for testing!
-- Help screen: tell the user how to play
-- Game save/load: (i.e., saving/loading the game state, in-progress, not just saving the player’s “next level”)
-## B-Level (pick either networked multiplayer or real-time)
+- Title Screen
+- About Screen
+- Scoring
+- Difficulty Levels
+- Sound Effects
+- Cheat mode
+- Help screen
+- Game save/load
+## B-Level
 - Real-time gameplay: allow the player to interact with the game in real-time, live gameplay
-- Multiple levels: The game will have at least 3 levels for the player to progress through
+- "Edgeless" world map: allow the player to move in any direction without crashing into an edge, but instead wrap the world so that the player can continue moving in one direction ad infinitum.
 ## A-Level
-- Networked multiplayer functionality
+- Multiple levels: The game will have at least 3 levels for the player to progress through
 ## Bonus
-- item
-
+- Networked multiplayer functionality: enable the game to handle multiple players
 
 
