@@ -8,6 +8,10 @@ The player will start the game on the "Start" screen where there will be options
 
 The game screen will be centered on the player's simulated space ship which will be controlled using a mouse to steer the ship and aim/fire its weapon, and keyboard to control vertical and horizontal movement. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
+Scoring will work as follows:
+- (Constant1 * numberOfBasesDestroyed + Constant2 * numberOfShipsDestroyed + Constant3 * numberOfLivesRemaining)/timeTakenToCompleteLevel
+- Each level will give the player an increasingly higher number of points in addition to the above formula upon completion.
+
 Each level of gameplay will provide the player with several randomly placed enemy bases and ships (as mentioned above) to fight against and attempt to destroy. The player will have a limited number of "lives" or attempts to finish a level before ending in a game over screen. The game over screen will force the player to start an entirely new game.
 
 # Sketch of Gamescreen
@@ -30,6 +34,7 @@ Each level of gameplay will provide the player with several randomly placed enem
 - Help screen
 - Game save/load
 - Basic gameplay
+- Game timer
 ## B-Level
 - Real-time gameplay: allow the player to interact with the game in real-time, live gameplay
 - Wandering obstacles that the player can crash into/must try to avoid
