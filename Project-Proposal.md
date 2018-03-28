@@ -6,7 +6,7 @@ You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job 
 # Game Details
 The player will start the game on the "Start" screen where there will be options to start a new game, load a previous game, read the "How To Play" section, or look at the credits. The new game selection will bring the player to a second screen where they will need to select the difficulty level before pressing the start button.
 
-The game screen will be centered on the player's simulated space ship which will be controlled using a keyboard for movement and attacks. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
+The game screen will be centered on the player's simulated space ship which will be controlled using a keyboard for movement and attacks. Movement can go in 8 directions using the WASD keys on the keyboard, while the spacebar will control attacks. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
 Scoring will work as follows:
 - (Constant1 * numberOfBasesDestroyed + Constant2 * numberOfShipsDestroyed + Constant3 * numberOfLivesRemaining)/timeTakenToCompleteLevel
