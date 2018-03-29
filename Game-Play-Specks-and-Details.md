@@ -18,5 +18,20 @@ The **mouse control** is problematic because it seems impractible. I think that 
   
   
 How will **shooting** work? There will be one shot which leaves the front of the gun when the space bar is hit. Later on in the game, we may create powerups which can modify shooting to a spray when the space bar is held down or perhaps so the gun fires in both directions. 
-
-How will **
+  
+  
+How will **Destruction** work for the various objects?
+- Astroids
+  - Indestructible
+- Enemy ships
+  - After one shot they are destroyed
+- Bases
+  - After 10 hits they are detsroyed. There will not have any "weak spots" because we need to keep our game simple
+- Powerups/Extra Lives
+  - Indestructible
+- Your ship
+  - You start off each level with one extra life.
+  - You must get shot three times before you move to your next life. 
+  
+  
+Will **Bases shoot**? Yes, the bases will shoot. Otherwise they would be indefensible. We will start off with them just shooting randomly in random directions with really slow bullets. 
