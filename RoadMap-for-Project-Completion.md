@@ -12,7 +12,7 @@ Tasks:
 Task sequences:  
 Much of what is done will be fine to do along side everything else. However, there are key peices which must get done early. The model must get done before the GUI. And the GUI will take a lot of time. Therefore, every piece of the GUI shich does not need to code should be under construction while the model is still being developed. I am thinking of finding good graphics and sound effects. Also, we can design the general outline of the GUI framework with the title screen and help screen and such before the model is finished. In theory, everything about the GUI can be developed before the model is complete up to where the actuall game starts. 
 
-Here in initial plan:
+Initial plan:
 - Person 1 starts working on the model stuff immediately and gets some empty classes and such in before Monday. He keeps working on the the model intensively for the rest of the week after intill it is spotless.
 - Person 2 works on the the GUI colleting images and designing the first couple screens. He could even get to the point of an empty space canvas with the stackpanal on the side for the levels and lives and such. The only thing which should be missing from the GUI by the time the model is complete is the live action gameplay. 
 - Person 3 works on the getting the high scores set up. He will mostly be serializing stuff into a text document and figuring out how to give the GUI access to that. He may need to collaborate wich Person 2 in order to actually get the high score screen active. 
