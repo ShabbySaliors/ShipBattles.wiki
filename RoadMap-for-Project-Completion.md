@@ -2,7 +2,6 @@ The first step to making a road map is listing all of the tasks which must get d
   
 Tasks:  
 - Make the model
-  - more details here
 - Make a save/laod serializer
 - Make a high score screen
 - Make a help and title screen
