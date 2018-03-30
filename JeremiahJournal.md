@@ -10,6 +10,5 @@
 | 03/27/2018  | Wrote some thoughts about the infinite world | .75 |
 | 03/28/2018  | Wrote up the wiki "Game Specks and Details" | 0.85 |
 | 03/29/2018  | Worked on the RoadMap | 0.75 |
-| 03/30/2018  | Workd more on the RoadMap | 0.75 | 
-
-
+| 03/30/2018  | Worked more on the RoadMap | 0.75 | 
+| 03/30/2018  | Had meeting | 0.7 |
