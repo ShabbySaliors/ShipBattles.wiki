@@ -28,10 +28,24 @@ For the alpha version, we need to start incorporating some actual gameplay. Ther
 - Since there is a high score system in place, the title screen should request a name when the play button is selcted. The scores will be displayed by name. 
 - The model will include logic of the model will include infinite world capabilites. This will affect slightly how the GUI designer makes the live action happen. 
 - The model will be mostly developed. It will included all the objects which are needed in the gameplay with the correct logic. Level logic will also be included. But in this version, it will be ignored by the GUI. 
+- Infinite world
+- Save/Load
   
 Getting it done:
-- Person 1, who works on the model should spend a lot of time over the week end developing the initial classes so that the game is functional from a model perspective by Monday. The reason this needs to be completed so soon is because the person 2 who works on the GUI must be given the material to work with so he can start. For the rest of the week, person 1 will work on the Model further trying add all the objects beyond the player's spaceship and the bases (which where done by Monday). He will assist the person 2 with any help he needs in incorporatin the model into a GUi.
+- Person 1, who works on the model should spend a lot of time over the week end developing the initial classes so that the game is functional from a model perspective by Monday. The reason this needs to be completed so soon is because the person 2 who works on the GUI must be given the material to work with so he can start. For the rest of the week, person 1 will work on the Model further trying add all the objects beyond the player's spaceship and the bases (which where done by Monday) and making the Save/Load serialization. He will assist the person 2 with any help he needs in incorporatin the model into a GUi.
 - Person 2 can start setting up the GUI over the weekend. He could make a title screen and help screen. He can create empty event handlers for the WASD keys and such. But most of this work will start on Monday when he begins to use implement the actual game model into the GUI. He will work on this for the rest of the week. 
 - Person 3 will start over the weekend on the Highscores serialization. As soon as person 2 has the title screen set up with a High-scores button, he will notify person 3 and let him know that the GUi is ready for him. Then player 3 will figure out what needs to be in the model to make the high scores work. He will add the necessary code in a method in the model which shall be call at the end of every game and updates to the highscores txt file. 
 
+## Beta Version 
+- Infinite levels
+- Cheat Mode
+- Extra Lives with floating repair kits
+- Astroids
+- Pretty Title page, Help page, and High scores page
+- 
+
+
+## From Meeting
+- Ranta = Player 2, Jeremiah = Player 1, Zach = Player 3
+- Zachary will do the help screens, high score screens and the Title screen. 
 
