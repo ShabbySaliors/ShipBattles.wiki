@@ -8,5 +8,7 @@
 | 03/27/2018  | Tried to draw a picture. Also just sat and thought about the game. | 1.00 |
 | 03/27/2018  | In-Lab meeting | .83 | 
 | 03/27/2018  | Wrote some thoughts about the infinite world | .75 |
-| 03/28/2018  | Wrote up the wiki "Game Specks and Details" | 0.85 | 
+| 03/28/2018  | Wrote up the wiki "Game Specks and Details" | 0.85 |
+| 03/29/2018  | Worked on the RoadMap | 0.75 |
+
 
