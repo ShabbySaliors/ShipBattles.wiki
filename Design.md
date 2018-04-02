@@ -1,5 +1,4 @@
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
-- [Model](../
+- [Model](../wiki/Game-Model)
 - [High Scores](../wiki/High-Score-Design)
-- [Serialization](../
-- [Roadmap](../
+- [Serialization](../wiki/Serialization-Design)
+- [Roadmap](../wiki/Road-Map)
