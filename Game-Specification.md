@@ -26,7 +26,7 @@ Scoring will work as follows:
 Each level of gameplay will provide the player with several randomly placed enemy bases and ships (as mentioned above) to fight against and attempt to destroy. The player will have a limited number of "lives" or attempts to finish a level before ending in a game over screen. The game over screen will force the player to start an entirely new game.
 
 # Sketch of Gamescreen
-![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/blob/master/Pencil-Sketch.png)
+![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/Images/Pencil-Sketch.png)
 
 # Technical Aspects
 - Platform: Windows 10
