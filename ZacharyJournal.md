@@ -1,15 +1,9 @@
 # **Zachary's TEMPORARY Work Journal (ShipBattles)**
 
 
-| Date | Tasks | Time Spent (hrs) |
+| Date | Tasks | Time Spent (hours) |
 |-------------|------------|------------|
-| 03/20/2018  | Planned "big picture" about game plan and set up the ShabbySailors GitHub organization  | 0.75 |
-| 03/24/2018  |  Set up this Journal, fixed the spelling on the ShabbySaliors organization name | 0.5 |
-| 03/27/2018  | Tried to draw a picture. Also just sat and thought about the game. | 1.00 |
-| 03/27/2018  | In-Lab meeting | .83 | 
-| 03/27/2018  | Wrote some thoughts about the infinite world | .75 |
-| 03/28/2018  | Wrote up the wiki "Game Specks and Details" | 0.85 |
-| 03/29/2018  | Worked on the RoadMap | 0.75 |
-| 03/30/2018  | Worked more on the RoadMap | 0.75 | 
-| 03/30/2018  | Had meeting | 0.7 |
-| 04/01/2018  | Worked on the Design Proposal and the Model classes | 2.4 |
+| 03/27/2018  | Participated in a lab meeting | .83 | 
+| 03/30/2018  | Participated in a meeting | 0.7 |
+| 04/02/2018  | Drew pencil sketches for two high-score related screens | 0.5 |
+| 04/02/2018  | Uploaded said sketches and put them onto the High Scores Design page | 0.5 |
