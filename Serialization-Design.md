@@ -1,0 +1,5 @@
+- Design your own serialization mechanism (do not use a library such as the JSON serialization library we discussed).
+- Follow the principle “let the object do the work” with regard to saving/loading objects. Each object should have a method that writes its state to the file / reads its state from the file.
+- All objects that load/save themselves should implement an interface that you design with methods to serialize and deserialize the object state. You do not need to write the serialization/deserialization code yet.
+- Define two methods named Load and Save in your GameController class that take a filename parameter and implement the overall load/save algorithm. Write unit tests. If the serialization/deserialization work is not done, it is acceptable for the unit tests to fail.
+- Write a Wiki document named Serialization Design that describes the format of the game file, shows the file you designed for your Load unit test, and links to relevant source code files in your repo (unit test, GameController with load/save). For some inspiration on how to write this section, see section 4.3.1.3.2 of this document.
