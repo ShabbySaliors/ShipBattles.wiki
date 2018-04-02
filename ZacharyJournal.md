@@ -1,4 +1,4 @@
-# **Zachary's TEMPORARY Work Journal (ShipBattles)**
+# **Zachary's Work Journal (ShipBattles)**
 
 
 | Date | Tasks | Time Spent (hours) |
