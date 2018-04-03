@@ -1,8 +1,74 @@
-Organize the roadmap into three milestones labeled Alpha, Beta, and Release Candidate. For each milestone, list the date due (refer to the course schedule), and create a table showing the features to be implemented for that milestone (from your revised project proposal), listed in order of priority (key features first).
-- For each feature, show the feature type (Required if it falls under the basic functionality requirements, or Optional if it is one of the above C-level features); developer(s) assigned to that feature; and the development status of each feature (Not Started, In Progress, Complete).
-- Organize the features so that at each milestone you submit a playable game (even if it is buggy and/or incomplete).
-- Critical core features should be scheduled for Alpha. Also, schedule High Score and Load/Save items for Alpha.
+# Road Map
 
-Try to organize the work so that developers can work independently.
+## Design Monday April 2
 
-Allocate the work as equally as possible.
+| Project Management | Type | Developer | Status |
+|--------------------|------|-----------|--------|
+| Game Specification | Required | Jeremiah | Completed |
+| Design             | Required	| Each Person Gets One Document | Completed |
+| Game Object Model  | Required | Jeremiah | Completed |
+| Road Map           | Required | Rusty    | Completed |
+| Journals           | Required	| Everyone | Up to Date as of April 2 |
+
+| Project Feature | Type | Developer | Status |
+|-----------------|------|-----------|--------|
+| High Scores             | Framework | Zachary  | Revision in Alpha/Beta |
+| Serialization/Load-Save | Framework | Jeremiah | Revision in Alpha/Beta |
+| Method Stubs            | Required  | All      | Completed |
+
+## Alpha Tuesday April 10
+
+| Project Management | Type | Developer | Status|
+|--------------------|------|-----------|-------|
+| Alpha Push       | Required | Jeremiah | Due |
+| Screen Recording | Required | Rusty    | Due |
+| Journals         | Required | All      | Due |
+| Road Map         | Required | Rusty    | Due |
+| Update README    | Required | All      | Due |
+
+| Project Feature | Type | Developer | Status |
+|-----------------|------|-----------|--------|
+| Basic Game Logic | B-level | Jeremiah | Due |
+| Main Menu (Help, Title, About) | B-level | Rusty | Due |
+| Gameplay GUI | B-level | Rusty | Due |
+| HighScore Screen & Scoring | B-level | Zachary | Due |
+| Serialization/Load-save | B-level | Jeremiah | Due |
+
+## Beta Monday April 16
+
+| Project Management | Type | Developer | Status |
+|--------------------|------|-----------|--------|
+| Beta Code Freeze       | Required | All | Due |
+| Beta Push & Bug Report | Required | Jeremiah | Due |
+| Update Road Map        | Required | Rusty | Due |
+| Screen Recording       | Required | Zachary | Due |
+| Update README          | Required | All | Due |
+| Update Journals        | Required | All | Due |
+
+| Feature | Type | Developer | Status |
+|---------|------|-----------|--------|
+| Advanced Game Logic | A-level | Jeremiah | Due |
+| Main Menu (Help, Title, About) | A-level | Rusty | Due |
+| HighScore Screen & Scoring | A-level | Zachary | Due |
+| Advanced GUI gameplay | A-level | Rusty | Due|
+| Obstacles | B-level | Rusty | Due |
+| Cheat Mode | B-level | Jeremiah | Due |
+
+
+## Release Candidate Monday April 23
+
+| Project Management | Type | Developer | Status |
+|--------------------|------|-----------|--------|
+| Release Candidate Push & Bug Report | Required | Jeremiah | Due |
+| Update Road Map        | Required | Rusty | Due |
+| Screen Recording       | Required | Zachary | Due |
+| Update README          | Required | All | Due |
+| Update Journals        | Required | All | Due |
+
+| Feature | Type | Developer | Status |
+|---------|------|-----------|--------|
+| Difficulty Levels & Infinite levels | B-level | Jeremiah & Rusty | Due |
+| Edgeless World Map | A-Level | Jeremiah | Due |
+| Polished Gameplay GUI | A-Level | Rusty | Due |
+
+
