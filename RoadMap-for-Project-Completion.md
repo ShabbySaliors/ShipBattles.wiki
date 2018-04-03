@@ -28,12 +28,12 @@
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
-| Basic Game Logic	C-level	Johannes	Completed
-| Level 1	C-level	Johannes	Completed
-| Difficulty EASY	C-level	Johannes	Pushed to Beta
-| Main Menu (High Score, Help, Title, About)	C-level	Johannes	Completed
-| HighScore redesigned	C-level	Case	Completed
-| Serialization/De-serialization updated	B-level	Santana	Completed
+| Basic Game Logic | B-level | Jeremiah | Due |
+| Difficulty Levels | B-level | Jeremiah | Due |
+| Main Menu (Help, Title, About) | B-level | Rusty | Due |
+| Gameplay GUI | B-level | Rusty | Due |
+| HighScore | B-level | Zachary | Due |
+| Serialization/Load-save updated | B-level | Jeremiah | Due |
 
 ## Beta Monday April 16
 
