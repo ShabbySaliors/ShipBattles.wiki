@@ -12,9 +12,9 @@
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
-| High Scores             | C-level  | Zachary  | Revision in Alpha/Beta |
-| Serialization/Load-Save | C-level  | Jeremiah | Revision in Alpha/Beta |
-| Method Stubs            | Required | All      | Completed |
+| High Scores             | Framework | Zachary  | Revision in Alpha/Beta |
+| Serialization/Load-Save | Framework | Jeremiah | Revision in Alpha/Beta |
+| Method Stubs            | Required  | All      | Completed |
 
 ## Alpha Tuesday April 10
 
@@ -33,7 +33,7 @@
 | Main Menu (Help, Title, About) | B-level | Rusty | Due |
 | Gameplay GUI | B-level | Rusty | Due |
 | HighScore | B-level | Zachary | Due |
-| Serialization/Load-save updated | B-level | Jeremiah | Due |
+| Serialization/Load-save | B-level | Jeremiah | Due |
 
 ## Beta Monday April 16
 
