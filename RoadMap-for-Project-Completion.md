@@ -29,10 +29,9 @@
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
 | Basic Game Logic | B-level | Jeremiah | Due |
-| Difficulty Levels | B-level | Jeremiah | Due |
 | Main Menu (Help, Title, About) | B-level | Rusty | Due |
 | Gameplay GUI | B-level | Rusty | Due |
-| HighScore | B-level | Zachary | Due |
+| HighScore Screen & Scoring | B-level | Zachary | Due |
 | Serialization/Load-save | B-level | Jeremiah | Due |
 
 ## Beta Monday April 16
@@ -48,14 +47,14 @@
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Load/Save Methods Revised	B-level	Santana	Completed
-| Game save/load	B-level	Santana	Pushed to Release Candidate
-| Select characters	Bonus	Johannes	Completed
-| High Score save/load	C-level	Case	Completed
-| High Score Window	C-level	Johannes/Case	Completed
-| Level 1	C-level	Case	Completed
-| Basic Obstacles	C-level	Johannes/Case	Completed
-| Scoring	C-level	Case	Completed
+| Advanced Game Logic | A-level | Jeremiah | Due |
+| Main Menu (Help, Title, About) | A-level | Rusty | Due |
+| HighScore Screen & Scoring | A-level | Zachary | Due |
+| Advanced GUI gameplay | A-level | Rusty | Due|
+| Difficulty Levels & Infinite levels | B-level | Jeremiah & Rusty | Due |
+| Obstacles | B-level | Rusty | Due |
+| Cheat Mode | B-level | Jeremiah | Due |
+
 
 ## Release Candidate Monday April 23
 
