@@ -13,3 +13,4 @@
 | 03/30/2018  | Worked more on the RoadMap | 0.75 | 
 | 03/30/2018  | Had meeting | 0.7 |
 | 04/01/2018  | Worked on the Design Proposal and the Model classes | 2.4 |
+| 04/02/2018  | Worked on the Model, serializtion, and their tests | 3.8 | 
