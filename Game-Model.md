@@ -22,7 +22,7 @@
 - Height, a Property which gest and sets the Height of the world.
 - Playership, a Property which contains a reference to the player's ship object.
 
-## Contorller
+## Controller
 - Username, a string which stores the name which the player types in for himself. 
 - World, a Property which references a GameWorld object.
 - level, a variable which starts at zero and reprisents the number of levels which the player has passed.
