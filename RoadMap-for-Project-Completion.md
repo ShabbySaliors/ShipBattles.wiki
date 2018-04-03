@@ -3,15 +3,16 @@
 ## Design Monday April 2
 
 | Project Management | Type | Developer | Status |
+|--------------------|------|-----------|--------|
+| Road Map           | Required | Rusty    | Completed |
+| Class Diagram      | Required | Jeremiah | Completed |
+| Game Specification | Required | Everyone | Completed |
+| Design             | Required	| Each Person Gets One Document | Completed |
+| Journals           | Required	| Everyone | Up to Date as of April 2 |
 |------------|-------------|------------|--------|
-| 
 
-Road Map	Required	Case	Completed
-Class Diagram	Required	Everyone	Completed
-Game Specification	Required	Santana	Completed
-Design	Required	Each Person Gets One Document	Completed
-Journals	Required	Everyone	Up to Date as of March 31
-Project Feature	Type	Developer	Status
+| Project Feature | Type | Developer | Status |
+|-----------------|------|-----------|--------|
 Class Diagram	Required	Case	Completed
 High Scores	C-level	Case	Revision in Alpha/Beta
 Serialization/Load-Save	B-level	Santana	Revision in Alpha/Beta
