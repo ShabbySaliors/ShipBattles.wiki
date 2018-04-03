@@ -51,7 +51,6 @@
 | Main Menu (Help, Title, About) | A-level | Rusty | Due |
 | HighScore Screen & Scoring | A-level | Zachary | Due |
 | Advanced GUI gameplay | A-level | Rusty | Due|
-| Difficulty Levels & Infinite levels | B-level | Jeremiah & Rusty | Due |
 | Obstacles | B-level | Rusty | Due |
 | Cheat Mode | B-level | Jeremiah | Due |
 
@@ -68,8 +67,9 @@
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Animation	B-level	Johannes/Case	Completed
-| Cheat Mode	C-level	Johannes	Completed
-| Levels 2 and 3	C-level	Johannes/Case	Completed
-| Difficulty MEDIUM & HARD	C-level	Johannes	Completed
+| Difficulty Levels & Infinite levels | B-level | Jeremiah & Rusty | Due |
+| Edgeless World Map | A-Level | Jeremiah | Due |
+| Polished Gameplay GUI | A-Level | Rusty | Due |
+
+
 
