@@ -12,12 +12,15 @@
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
-Class Diagram	Required	Case	Completed
-High Scores	C-level	Case	Revision in Alpha/Beta
-Serialization/Load-Save	B-level	Santana	Revision in Alpha/Beta
-Method Stubs	Required	Everyone	Completed
-Alpha Wed April 5
-Project Management	Type	Developer	Status
+| Class Diagram           | Required | Case | Completed |
+| High Scores             | C-level  | Case | Revision in Alpha/Beta |
+| Serialization/Load-Save | B-level  | Santana | Revision in Alpha/Beta |
+| Method Stubs            | Required | Everyone | Completed |
+
+## Alpha Wed April 5
+
+| Project Management | Type | Developer | Status|
+|--------------------|------|-----------|-------|
 Alpha Push	Required	Case	Completed
 Screen Recording	Required	Case	Completed
 Journals	Required	All	Up to Date as of April 5
