@@ -42,10 +42,9 @@
 | Beta Code Freeze       | Required | All | Due |
 | Beta Push & Bug Report | Required | Jeremiah | Due |
 | Update Road Map        | Required | Rusty | Due |
-| Screen Recording       | Required | Rusty | Due |
+| Screen Recording       | Required | Zachary | Due |
 | Update README          | Required | All | Due |
 | Update Journals        | Required | All | Due |
-| Assess Comments        | Required | Santana | Due |
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
@@ -62,9 +61,11 @@
 
 | Project Management | Type | Developer | Status |
 |--------------------|------|-----------|--------|
-| Update Road Map	Required	Santana	Up to Date as of April 19
-| Update README	Required	Santana	Up to Date as of April 19
-| Update Journals	Required	All	Up to Date as of April 19
+| Release Candidate Push & Bug Report | Required | Jeremiah | Due |
+| Update Road Map        | Required | Rusty | Due |
+| Screen Recording       | Required | Zachary | Due |
+| Update README          | Required | All | Due |
+| Update Journals        | Required | All | Due |
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
