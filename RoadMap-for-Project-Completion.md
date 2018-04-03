@@ -9,7 +9,6 @@
 | Game Specification | Required | Everyone | Completed |
 | Design             | Required	| Each Person Gets One Document | Completed |
 | Journals           | Required	| Everyone | Up to Date as of April 2 |
-|------------|-------------|------------|--------|
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
