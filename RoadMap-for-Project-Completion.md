@@ -39,11 +39,13 @@
 
 | Project Management | Type | Developer | Status |
 |--------------------|------|-----------|--------|
-| Update Road Map	Required	Santana	Up to Date as of April 12
-| Screen Recording	Required	Case	Completed
-| Update README	Required	Santana	Up to Date as of April 12
-| Update Journals	Required	All	Up to Date as of April 12
-| Assess Comments	Required	Santana	Completed
+| Beta Code Freeze       | Required | All | Due |
+| Beta Push & Bug Report | Required | Jeremiah | Due |
+| Update Road Map        | Required | Rusty | Due |
+| Screen Recording       | Required | Rusty | Due |
+| Update README          | Required | All | Due |
+| Update Journals        | Required | All | Due |
+| Assess Comments        | Required | Santana | Due |
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
