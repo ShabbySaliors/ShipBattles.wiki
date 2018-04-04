@@ -7,3 +7,4 @@
 | 03/30/2018  | Participated in a team meeting | 40 |
 | 04/02/2018  | Drew pencil sketches for two high-score related screens | 30 |
 | 04/02/2018  | Uploaded said sketches and put them onto the High Scores Design page | 40 |
+| 04/04/2018  | Participated in a team meeting/evaluation in class | 35 |
