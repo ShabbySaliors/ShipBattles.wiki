@@ -15,4 +15,5 @@
 | 04/01/2018  | Worked on the Design Proposal and the Model classes | 2.4 |
 | 04/02/2018  | Worked on the Model, serializtion, and their tests. Also the project Design | 4.3 | 
 | 04/06/2018  | Added the DoNextMove to the method, brainstormed general design | .80 |
+| 04/06/2018  | Changed varialbe types in model. Started on First DoNextAction() implimentation | 0.60 |
 
