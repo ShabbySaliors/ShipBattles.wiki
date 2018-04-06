@@ -8,4 +8,4 @@
 | 04/02/2018  | Drew pencil sketches for two high-score related screens | 30 |
 | 04/02/2018  | Uploaded said sketches and put them onto the High Scores Design page | 40 |
 | 04/04/2018  | Participated in a team meeting/evaluation in class | 35 |
-| 04/05/2018  | Worked on polishing High Scores | ?? |
+| 04/05/2018  | Worked on polishing High Scores | 195? |
