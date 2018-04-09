@@ -18,3 +18,4 @@
 | 04/06/2018  | Changed varialbe types in model. Started on First DoNextAction() implimentation | 0.60 |
 | 04/06/2018  | AI Ship logic | 0.80 | 
 | 04/08/2018  | Started on the main game loop in the controller | 0.80 | 
+| 04/08/2018  | Added GamePlayWindow and worked on main game loop | 2.5 | 
