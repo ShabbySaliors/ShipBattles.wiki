@@ -10,3 +10,4 @@
 | 04/04/2018  | Participated in a team meeting/evaluation in class | 35 |
 | 04/05/2018  | Worked on polishing High Scores | 195 |
 | 04/06/2018  | Worked on polishing High Scores some more | 120 |
+| 04/09/2018  | Worked on polishing High Scores even more | 160 |
