@@ -19,3 +19,4 @@
 | 04/06/2018  | AI Ship logic | 0.80 | 
 | 04/08/2018  | Started on the main game loop in the controller | 0.80 | 
 | 04/08/2018  | Added GamePlayWindow and worked on main game loop | 2.5 | 
+| 04/10/2018  | Added Worked on getting the images to appear on the canvas -- task incomplete | 1.00 | 
