@@ -30,9 +30,9 @@
 |-----------------|------|-----------|--------|
 | Basic Game Logic | B-level | Jeremiah | Due |
 | Main Menu (Help, Title, About) | B-level | Rusty | Due |
-| Gameplay GUI | B-level | Rusty | Due |
+| Gameplay GUI | B-level | Jeremiah | Due |
 | HighScore Screen & Scoring | B-level | Zachary | Due |
-| Serialization/Load-save | B-level | Jeremiah | Due |
+| Serialization/Load-save | B-level | Rusty | Due |
 
 ## Beta Monday April 16
 
