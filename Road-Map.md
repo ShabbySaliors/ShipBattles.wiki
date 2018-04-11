@@ -22,9 +22,9 @@
 |--------------------|------|-----------|-------|
 | Alpha Push       | Required | Jeremiah | Completed |
 | Screen Recording | Required | Zachary  | Completed |
-| Journals         | Required | All      | In Progress |
-| Road Map         | Required | Rusty    | In Progress |
-| Update README    | Required | All      | Due |
+| Journals         | Required | All      | Completed |
+| Road Map         | Required | Rusty    | Completed |
+| Update README    | Required | All      | Completed |
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
