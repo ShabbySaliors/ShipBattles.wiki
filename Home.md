@@ -1,1 +1,3 @@
-Welcome to the ShipBattles wiki!
+- [Design](../wiki/Design)
+- [Roadmap](../wiki/Road-Map)
+- [Game Specification](../wiki/Game-Specification)
