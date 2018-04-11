@@ -20,7 +20,7 @@
 
 | Project Management | Type | Developer | Status|
 |--------------------|------|-----------|-------|
-| Alpha Push       | Required | Jeremiah | Due |
+| Alpha Push       | Required | Jeremiah | Completed |
 | Screen Recording | Required | Zachary  | Completed |
 | Journals         | Required | All      | In Progress |
 | Road Map         | Required | Rusty    | In Progress |
