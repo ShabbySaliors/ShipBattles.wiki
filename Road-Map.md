@@ -21,14 +21,14 @@
 | Project Management | Type | Developer | Status|
 |--------------------|------|-----------|-------|
 | Alpha Push       | Required | Jeremiah | Due |
-| Screen Recording | Required | Rusty    | Due |
+| Screen Recording | Required | Zachary  | Due |
 | Journals         | Required | All      | In Progress |
 | Road Map         | Required | Rusty    | In Progress |
 | Update README    | Required | All      | Due |
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
-| Basic Game Logic | B-level | Jeremiah | Completed |
+| Basic Game Logic | Working Logic | Jeremiah | Completed |
 | Main Menu (Help, Title, About) | B-level | Rusty | Completed |
 | Gameplay GUI | B-level | Jeremiah | Completed |
 | HighScore Screen & Scoring | Basic Logic | Zachary | Completed |
