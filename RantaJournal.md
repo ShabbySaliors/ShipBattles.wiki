@@ -2,10 +2,14 @@
 
 | Date     | Tasks Accomplished | Time Spent (hours) |
 |---------------|----------------|---------------|
-| 03/26/18 | Worked on the group's proposal wiki.                              | 0.50 |
-| 03/27/18 | Continued work on the proposal wiki.                              | 1.50 |
-| 03/27/18 | In-Lab meeting                                                    | 0.75 |
-| 03/30/18 | Team meeting about organization of project and individual roles.  | 0.75 |
-| 04/01/18 | Worked on the initial set-up of the GUI.                          | 2.00 |
-| 04/02/18 | Continued work on the GUI.                                        | 1.00 |
-| 04/02/18 | Wrote the project Road Map.                                       | 2.00 |
+| 03/26/18 | Worked on the group's proposal wiki.                                                  |  0.50 |
+| 03/27/18 | Continued work on the proposal wiki.                                                  |  1.50 |
+| 03/27/18 | In-Lab meeting                                                                        |  0.75 |
+| 03/30/18 | Team meeting about organization of project and individual roles.                      |  0.75 |
+| 04/01/18 | Worked on the initial set-up of the GUI.                                              |  2.00 |
+| 04/02/18 | Continued work on the GUI.                                                            |  1.00 |
+| 04/02/18 | Wrote the project Road Map.                                                           |  2.00 |
+| 04/08/18 | Worked on Serialization/Load-Save logic.                                              |  2.00 |
+| 04/10/18 | Continued work on Serialization/Load-Save logic.                                      |  2.00 |
+| 04/10/18 | Updated Serialization, worked on Help & About screens, and worked on Road Map         |  3.00 |
+| -----    | Total Hours Worked:                                                                   | 15.50 |
