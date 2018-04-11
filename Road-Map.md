@@ -22,17 +22,17 @@
 |--------------------|------|-----------|-------|
 | Alpha Push       | Required | Jeremiah | Due |
 | Screen Recording | Required | Rusty    | Due |
-| Journals         | Required | All      | Due |
-| Road Map         | Required | Rusty    | Due |
+| Journals         | Required | All      | In Progress |
+| Road Map         | Required | Rusty    | In Progress |
 | Update README    | Required | All      | Due |
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
-| Basic Game Logic | B-level | Jeremiah | Due |
-| Main Menu (Help, Title, About) | B-level | Rusty | Due |
-| Gameplay GUI | B-level | Jeremiah | Due |
-| HighScore Screen & Scoring | B-level | Zachary | Due |
-| Serialization/Load-save | B-level | Rusty | Due |
+| Basic Game Logic | B-level | Jeremiah | Completed |
+| Main Menu (Help, Title, About) | B-level | Rusty | Completed |
+| Gameplay GUI | B-level | Jeremiah | Completed |
+| HighScore Screen & Scoring | Basic Logic | Zachary | Completed |
+| Serialization/Load-save | Basic Logic | Rusty | Completed |
 
 ## Beta Monday April 16
 
@@ -53,6 +53,7 @@
 | Advanced GUI gameplay | A-level | Rusty | Due|
 | Obstacles | B-level | Rusty | Due |
 | Cheat Mode | B-level | Jeremiah | Due |
+| Serialization/Load-save | A-level | Rusty | Completed |
 
 
 ## Release Candidate Monday April 23
