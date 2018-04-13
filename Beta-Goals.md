@@ -36,7 +36,7 @@
 | Help screen | To Do |
 | Game save/load | To Do |
 | Game timer | To Do |
-| High Score Screen | To Finish |
+| High Score Screen | To Do |
 | Real-time gameplay: allow the player to interact with the game in real-time, live gameplay | Done |
 | Wandering obstacles that the player can crash into/must try to avoid | To Do |
 | Basic keyboard only controls | Done |
