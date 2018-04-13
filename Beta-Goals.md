@@ -25,7 +25,9 @@
 | Save & Load | High Scores | Make Levels |
 | Getter Graphics | Stack Panel On the side of the game | Make Multiples Lives |
 | Sound Effects| Username Window | Limit the Distance of the Bullets | 
-| Revise Help Screen | End of Game animation  | 
+| Revise Help Screen | End of Game animation  | Infinite World | 
+| | | Make sure that objects don't spawn on each other |
+| 
 
 
 |Stuff | ME|
