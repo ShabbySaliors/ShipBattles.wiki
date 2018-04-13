@@ -19,7 +19,8 @@
 - Make an infinite world
 - 
 - 
-
+|Stuff | ME|
+| -----------------| --------|
 | Difficulty Levels | To Do |
 | Sound Effects | To Do |
 | Cheat mode | To Do |
