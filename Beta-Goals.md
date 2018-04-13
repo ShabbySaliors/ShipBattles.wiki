@@ -22,9 +22,9 @@
 
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
-| Save & Load | High Scores | 
-| Getter Graphics | 
-| Sound Effects| 
+| Save & Load | High Scores | |
+| Getter Graphics | Stack Panel On the side of the game | |
+| Sound Effects| | | 
 | 
 
 
