@@ -17,15 +17,15 @@
 - Get a good graphic for the bullets
 - Make it so that the bullets get deleted after they go a certain distance. 
 - Make an infinite world
-- 
+- Make it so that objects don't spawn on each other. 
 - 
 
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
-| Save & Load | High Scores | |
-| Getter Graphics | Stack Panel On the side of the game | |
-| Sound Effects| Username Window | | 
-| Revise Help Screen |   | 
+| Save & Load | High Scores | Make Levels |
+| Getter Graphics | Stack Panel On the side of the game | Make Multiples Lives |
+| Sound Effects| Username Window | Limit the Distance of the Bullets | 
+| Revise Help Screen | End of Game animation  | 
 
 
 |Stuff | ME|
