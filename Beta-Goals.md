@@ -30,7 +30,8 @@
 | | | Cheat Mode | 
 | | | Make the Scoring word Correctly | 
 | | | Bullet's Die when they hit something | 
-| | |  
+| | | Enemy Ships cannot fly over their bases | 
+
 
 
 |Stuff | ME|
