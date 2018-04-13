@@ -21,7 +21,7 @@
 - 
 
 Questions:
-- What will happened graphically when the Game ends? 
+- What will happened graphically when the Game ends? -- Let the stack panel handle this. 
 - What button should be press to save? 
 - Should happened between the levels?
 
