@@ -47,13 +47,12 @@
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Advanced Game Logic | A-level | Jeremiah | Due |
-| Main Menu (Help, Title, About) | A-level | Rusty | Due |
-| HighScore Screen & Scoring | A-level | Zachary | Due |
-| Advanced GUI gameplay | A-level | Rusty | Due|
-| Obstacles | B-level | Rusty | Due |
-| Cheat Mode | B-level | Jeremiah | Due |
-| Serialization/Load-save | A-level | Rusty | Completed |
+| Advanced Game Logic            | A-level  | Jeremiah | Due |
+| Cheat Mode                     | Required | Jeremiah | Due |
+| Main Menu (Help, Title, About) | Required | Rusty    | Due |
+| Serialization/Load-save        | Required | Rusty    | Due |
+| HighScore Screen & Scoring     | Required | Zachary  | Due |
+| Username Entry                 | Required | Zachary  | Due |
 
 
 ## Release Candidate Monday April 23
