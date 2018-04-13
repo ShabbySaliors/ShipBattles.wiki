@@ -19,9 +19,6 @@
 - Make an infinite world
 - 
 - 
-|Rusty | Zach | Jeremiah |
-|---------|-------|-------|
-|  | . . . | . . . |
 
 | Difficulty Levels | To Do |
 | Sound Effects | To Do |
