@@ -14,11 +14,14 @@
 - Get Words on the help screen which tell the player how to play the game.
 - Get an infinitely scrolling world
 - Have the state of the game be displayed on the sideline in a stack panel. (not me?)
+- Get a good graphic for the bullets
+- Make it so that the bullets get deleted after they go a certain distance. 
+- Make an infinite world
 - 
 - 
-|---------|-------|-------|
 |Rusty | Zach | Jeremiah |
-| . . . | . . . | . . . |
+|---------|-------|-------|
+|  | . . . | . . . |
 
 Difficulty Levels -- To Do
 Sound Effects -- To Do
