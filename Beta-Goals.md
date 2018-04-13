@@ -25,6 +25,8 @@ Questions:
 - What button should be press to save? 
 - Should happened between the levels?
 
+"P" for pause and save
+
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
 | Save & Load | High Scores | Make Levels |
