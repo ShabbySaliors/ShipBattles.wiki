@@ -24,8 +24,8 @@
 | ------ | ------ | --------- | 
 | Save & Load | High Scores | |
 | Getter Graphics | Stack Panel On the side of the game | |
-| Sound Effects| | | 
-| 
+| Sound Effects| Username Window | | 
+| Revise Help Screen |   | 
 
 
 |Stuff | ME|
