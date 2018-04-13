@@ -16,6 +16,9 @@
 - Have the state of the game be displayed on the sideline in a stack panel. (not me?)
 - 
 - 
+|---------|-------|-------|
+|Rusty | Zach | Jeremiah |
+| . . . | . . . | . . . |
 
 Difficulty Levels -- To Do
 Sound Effects -- To Do
