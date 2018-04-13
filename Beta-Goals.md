@@ -1,0 +1,29 @@
+## Implementations of the Beta.
+
+- Make the High Scores Actually Work
+- Make the scoring include time like it was supposed to
+- Improve the end of game animation (not me?)
+- Make it so that if you press a button it will put you into cheat mode. (Let the button be "C" for cheat? This shouldn't be very hard. Just make the player invincible, or give him infinite lives.)
+- Give the player multiple Lives
+- Make collisions do something if they happen with an asteroid or life. 
+- Get a better GUI for the life
+- Get a getter GUI for the Base
+- Get the white off of the images (not me?)
+- Get the images to face in the direction of movement (not me?)
+- Ask Ranta what the difficulty levels are suppose to represent.
+- Get Words on the help screen which tell the player how to play the game.
+- Get an infinitely scrolling world
+- Have the state of the game be displayed on the sideline in a stack panel. (not me?)
+- 
+- 
+
+Difficulty Levels -- To Do
+Sound Effects -- To Do
+Cheat mode -- To Do
+Help screen -- To Do
+Game save/load -- To Do
+Game timer -- To Do
+High Score Screen -- To Finish
+Real-time gameplay: allow the player to interact with the game in real-time, live gameplay -- Done
+Wandering obstacles that the player can crash into/must try to avoid -- To Do
+Basic keyboard only controls -- Done
