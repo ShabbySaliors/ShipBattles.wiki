@@ -38,19 +38,19 @@ Each level of gameplay will provide the player with several randomly placed enem
 ## C-level
 - Game is inherently live: see B-level
 ## B-Level
-- Title Screen
-- About Screen
-- Scoring
-- Difficulty Levels
-- Sound Effects
-- Cheat mode
-- Help screen
-- Game save/load
-- Game timer
-- High Score Screen
-- Real-time gameplay: allow the player to interact with the game in real-time, live gameplay
-- Wandering obstacles that the player can crash into/must try to avoid
-- Basic keyboard only controls
+- Title Screen -- Done
+- About Screen  -- ?
+- Scoring  -- ?
+- Difficulty Levels  -- To Do
+- Sound Effects  -- To Do 
+- Cheat mode  -- To Do 
+- Help screen  -- To Do 
+- Game save/load  -- To Do 
+- Game timer  -- To Do 
+- High Score Screen  -- To Finish
+- Real-time gameplay: allow the player to interact with the game in real-time, live gameplay -- Done
+- Wandering obstacles that the player can crash into/must try to avoid -- To Do 
+- Basic keyboard only controls -- Done
 ## A-Level
 - "Edgeless" world map: allow the player to move in any direction without crashing into an edge, but instead wrap the world so that the player can continue moving in one direction ad infinitum.
 ## Bonus
