@@ -20,6 +20,11 @@
 - Make it so that objects don't spawn on each other. 
 - 
 
+Questions:
+- What will happened graphically when the Game ends? 
+- What button should be press to save? 
+- Should happened between the levels?
+
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
 | Save & Load | High Scores | Make Levels |
