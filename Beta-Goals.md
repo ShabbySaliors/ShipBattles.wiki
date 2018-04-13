@@ -22,6 +22,9 @@
 
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
+| Save & Load | High Scores | 
+| Getter Graphics | 
+| Sound Effects| 
 | 
 
 
