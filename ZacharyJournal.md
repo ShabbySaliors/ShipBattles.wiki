@@ -12,3 +12,4 @@
 | 04/06/2018  | Worked on polishing High Scores some more | 120 |
 | 04/09/2018  | Worked on polishing High Scores even more | 160 |
 | 04/10/2018  | Finished work on Alpha submission | 50 |
+| 04/13/2018  | Participated in another team meeting | 50 |
