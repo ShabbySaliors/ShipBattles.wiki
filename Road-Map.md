@@ -47,8 +47,12 @@
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Advanced Game Logic            | A-level  | Jeremiah | Due |
-| Cheat Mode                     | Required | Jeremiah | Due |
+| Unlimited Levels               | Bonus    | Jeremiah | Complete |
+| Time based scoring             | B-Level  | Jeremiah | Due | 
+| Asteroid Collisions            | B-Level  | Jeremiah | Due | 
+| Extra Lives                    | B-Level  | Jeremiah | Due |
+| Edgeless World Map             | A-Level  | Jeremiah | Due | 
+| Cheat Mode                     | Required | Jeremiah | Complete |
 | Main Menu (Help, Title, About) | Required | Rusty    | Due |
 | Serialization/Load-save        | Required | Rusty    | Due |
 | HighScore Screen & Scoring     | Required | Zachary  | Due |
