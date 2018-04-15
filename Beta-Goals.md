@@ -49,7 +49,7 @@ Questions:
 #6 Make sure objects don't spawn on each other  
 #7 Make collisions work with Asteroids  
 #8 Make the Enemy Ship not be able to fly over their bases  
-#9 Make the Infinite World  
+#9 Make the Infinite World // items wandering off the screen will be fixed here. 
 
 
 |Stuff | ME|
