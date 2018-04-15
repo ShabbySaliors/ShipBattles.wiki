@@ -14,4 +14,5 @@
 | 04/10/18 | Updated Serialization, worked on Help & About screens, and worked on Road Map         |  3.00 |
 | 04/12/18 | Re-worked serialization logic.                                                        |  2.00 |
 | 04/13/18 | Team meeting                                                                          |  1.00 |
-| -----    | Total Hours Worked:                                                                   | 18.50 |
+| 04/14/18 | Updated graphics.                                                                     |  1.00 |
+| -----    | Total Hours Worked:                                                                   | 19.50 |
