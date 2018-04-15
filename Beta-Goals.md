@@ -41,15 +41,15 @@ Questions:
   
   
   
-#1 Limit the distance of the bullets
-#2 Make Levels
-#3 Make Multiple Lives
-#4 Make Scoring world correctly
-#5 Make the Bullet's Die when they hit something
-#6 Make sure objects don't spawn on each other
-#7 Make collisions work with Asteroids
-#8 Make the Enemy Ship not be able to fly over their bases
-#9 Make the Infinite World
+#1 Limit the distance of the bullets  
+#2 Make Levels  
+#3 Make Multiple Lives  
+#4 Make Scoring world correctly  
+#5 Make the Bullet's Die when they hit something  
+#6 Make sure objects don't spawn on each other  
+#7 Make collisions work with Asteroids  
+#8 Make the Enemy Ship not be able to fly over their bases  
+#9 Make the Infinite World  
 
 
 |Stuff | ME|
