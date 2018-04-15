@@ -22,4 +22,5 @@
 | 04/10/2018  | Added Worked on getting the images to appear on the canvas -- task incomplete | 1.00 | 
 | 04/10/2018  | Worked on the model and GUI all day. Got it up to halfway through b level | 8.00 |
 | 04/13/2018  | Wrote the Beta Goals and Team4 Meeting | 1.20 | 
+| 04/15/2018  | Cheat Mode, Limited Bullet Distance, Multiple Levels | 1.70 | 
 | ----------  | Total | ???? |
