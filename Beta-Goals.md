@@ -64,3 +64,8 @@ Questions:
 | Real-time gameplay: allow the player to interact with the game in real-time, live gameplay | Done |
 | Wandering obstacles that the player can crash into/must try to avoid | To Do |
 | Basic keyboard only controls | Done |
+
+## How the level timer might work
+I need to make sure that when the game is reloaded, the time will still be the same. 
+
+Could have a class called LevelTimer which has an initial time and a current time. Then it could that the difference between the two be displayed. Then you could have the load method handle the time between the saved game's starting time and the current time. There would be some math, but it would all be in the same place. 
