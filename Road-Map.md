@@ -41,7 +41,7 @@
 | Beta Code Freeze       | Required | All | Complete |
 | Beta Push & Bug Report | Required | Jeremiah | Complete |
 | Update Road Map        | Required | Rusty | Complete |
-| Screen Recording       | Required | Zachary | Complete |
+| Screen Recording       | Required | Rusty | Complete |
 | Update README          | Required | All | Complete |
 | Update Journals        | Required | All | Complete |
 
