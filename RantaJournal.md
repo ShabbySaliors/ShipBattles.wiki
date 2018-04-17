@@ -15,4 +15,5 @@
 | 04/12/18 | Re-worked serialization logic.                                                        |  2.00 |
 | 04/13/18 | Team meeting                                                                          |  1.00 |
 | 04/14/18 | Updated graphics.                                                                     |  1.50 |
-| -----    | Total Hours Worked:                                                                   | 20.00 |
+| 04/16/18 | Overhauled Save/Load functionality/logic                                              |  2.00 |
+| -----    | Total Hours Worked:                                                                   | 22.00 |
