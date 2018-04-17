@@ -38,23 +38,24 @@
 
 | Project Management | Type | Developer | Status |
 |--------------------|------|-----------|--------|
-| Beta Code Freeze       | Required | All | Due |
-| Beta Push & Bug Report | Required | Jeremiah | Due |
-| Update Road Map        | Required | Rusty | Due |
-| Screen Recording       | Required | Zachary | Due |
-| Update README          | Required | All | Due |
-| Update Journals        | Required | All | Due |
+| Beta Code Freeze       | Required | All | Complete |
+| Beta Push & Bug Report | Required | Jeremiah | Complete |
+| Update Road Map        | Required | Rusty | Complete |
+| Screen Recording       | Required | Zachary | Complete |
+| Update README          | Required | All | Complete |
+| Update Journals        | Required | All | Complete |
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
 | Unlimited Levels               | Bonus    | Jeremiah | Complete |
 | Time based scoring             | B-Level  | Jeremiah | Complete | 
-| Asteroid Collisions            | B-Level  | Jeremiah | Due | 
-| Extra Lives                    | B-Level  | Jeremiah | Due |
-| Edgeless World Map             | A-Level  | Jeremiah | Due | 
+| Asteroid Collisions            | B-Level  | Jeremiah | Re-scheduled for RC | 
+| Extra Lives                    | B-Level  | Jeremiah | Re-scheduled for RC |
+| Edgeless World Map             | A-Level  | Jeremiah | Re-scheduled for RC | 
 | Cheat Mode                     | Required | Jeremiah | Complete |
-| Main Menu (Help, Title, About) | Required | Rusty    | Due |
-| Serialization/Load-save        | Required | Rusty    | Due |
+| Main Menu (Help, Title, About) | Required | Rusty    | Complete |
+| Serialization/Load-save        | Required | Rusty    | Complete |
+| Updated Graphics               | B-level  | Rusty    | Complete |
 | HighScore Screen & Scoring     | Required | Zachary  | Complete |
 | Username Entry                 | Required | Zachary  | Complete |
 
