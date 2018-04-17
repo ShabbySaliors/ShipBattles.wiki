@@ -24,4 +24,4 @@
 | 04/13/2018  | Wrote the Beta Goals and Team4 Meeting | 1.20 | 
 | 04/15/2018  | Cheat Mode, Limited Bullet Distance, Multiple Levels | 1.50 | 
 | 04/16/2018  | Timer Scoring, Helped with the Stack Panel, Played the Game, Worked on the Documents For Beta | 3.00 | 
-| ----------  | Total | ???? |
+| ----------  | Total | 32.34 |
