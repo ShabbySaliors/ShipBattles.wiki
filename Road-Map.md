@@ -75,6 +75,9 @@
 | Asteroid Collisions                 | B-Level  | Jeremiah | Due | 
 | Extra Lives                         | B-Level  | Jeremiah | Due |
 | Edgeless World Map                  | A-Level  | Jeremiah | Due | 
-| Sound Effects                       | A-Level  | Rusty    | Due |
+| Sound Effects/Music                 | B-Level  | Rusty    | Due |
+| Randomly Themed Game Graphics for different levels       | A-Level  | Rusty    | Due |
+| Player HUD                          | A-Level  | Zachary  | Due |
+| Pause between levels                | A-Level  | Zachary  | Due |
  
 
