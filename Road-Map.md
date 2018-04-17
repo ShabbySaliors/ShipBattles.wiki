@@ -72,8 +72,9 @@
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Difficulty Levels & Infinite levels | B-level | Jeremiah & Rusty | Due |
-| Edgeless World Map | A-Level | Jeremiah | Due |
-| Polished Gameplay GUI | A-Level | Rusty | Due |
-
+| Asteroid Collisions                 | B-Level  | Jeremiah | Due | 
+| Extra Lives                         | B-Level  | Jeremiah | Due |
+| Edgeless World Map                  | A-Level  | Jeremiah | Due | 
+| Sound Effects                       | A-Level  | Rusty    | Due |
+ 
 
