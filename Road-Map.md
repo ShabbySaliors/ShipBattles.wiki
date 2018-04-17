@@ -8,7 +8,7 @@
 | Design             | Required	| Each Person Gets One Document | Completed |
 | Game Object Model  | Required | Jeremiah | Completed |
 | Road Map           | Required | Rusty    | Completed |
-| Journals           | Required	| Everyone | Up to Date as of April 2 |
+| Journals           | Required	| Everyone | Completed |
 
 | Project Feature | Type | Developer | Status |
 |-----------------|------|-----------|--------|
