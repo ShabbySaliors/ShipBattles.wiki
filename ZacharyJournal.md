@@ -14,3 +14,4 @@
 | 04/10/2018  | Finished work on Alpha submission | 50 |
 | 04/13/2018  | Participated in another team meeting | 50 |
 | 04/15/2018  | Worked on the High Score class | 180 |
+| 04/16/2018  | Finished work for Bate | 15 |
