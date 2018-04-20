@@ -24,14 +24,10 @@
 | Ranta | Metzger | England | 
 | ------ | ------ | --------- | 
 | Save & Load | High Scores (Fix Bug) |  Make collisions do something if they happen with an asteroid or life |
-| | Stack Panel On the side of the game | Make Multiples Lives |
-| Sound Effects|  |End of Game animation | 
-| Revise Help Screen | | Infinite World | 
+| Revise Help Screen | Stack Panel On the side of the game | Make Multiples Lives |
+| Sound Effects| Make Ctrl + S save |Make the difficulty level buttons work | 
+| |End of Game animation  | Infinite World | 
 | | | Make Enter pause the game and restart |
-| | | Make Ctrl + S save | 
-| | | Make the difficulty level buttons work | 
-| | | | 
-| | | | 
 
 ### Strategy
 Here are the restrictions for the time between the final release and our release candidate. "After the Release Candidate deadline, any features that are not complete must be removed from the code base, so carefully prioritize your work to ensure that core functionality is in place. Only bug fixing, visual polishing, and code commenting/cleanup are allowed for the Final Release." 
