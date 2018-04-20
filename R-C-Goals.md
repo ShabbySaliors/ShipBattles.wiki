@@ -14,8 +14,9 @@
   - Number of Points
   - What level you're on
   - A Text box for updating the play of random info
-     - for example, we could scratch the extra window that pops up when the game is over and just hast some giant text tell the player that the game is over.
-    - We should also have this text box indicate when the player is in cheat mode
+     - for example, we could scratch the extra window that pops up when the game is over and just hast some giant text tell the player that the game is over. 
+     - Have it indicate when the game is paused. 
+     - We should also have this text box indicate when the player is in cheat mode
 - Make Enter pause the game and restart it.
 - Make Ctrl + S save.
 
