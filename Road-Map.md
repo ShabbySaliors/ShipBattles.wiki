@@ -77,10 +77,11 @@
 | Edgeless World Map                  | A-Level  | Jeremiah | Due | 
 | Make the difficulty level buttons work | A-Level | Jeremiah | Due |
 | Sound Effects/Music                 | B-Level  | Rusty    | Due |
+| Serialization                       | Required | Rusty    | Due |
 | Randomly Themed Game Graphics for different levels       | A-Level  | Rusty    | Due |
 | Player HUD                          | A-Level  | Zachary  | Due |
 | Pause between levels                | A-Level  | Zachary  | Due |
-| Make Enter pause the game and restart | A-Level | Zachary | Due | 
+| Pause the game and restart | A-Level | Zachary | Due | 
 | Make Ctrl + S save | A-Level | Zachary | Due |
  
 
