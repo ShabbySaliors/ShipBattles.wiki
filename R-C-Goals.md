@@ -18,4 +18,21 @@
     - We should also have this text box indicate when the player is in cheat mode
 - Make Enter pause the game and restart it.
 - Make Ctrl + S save.
-- Make an infinite world
+
+### Distribution of work
+| Ranta | Metzger | England | 
+| ------ | ------ | --------- | 
+| Save & Load | High Scores (Fix Bug) |  Make collisions do something if they happen with an asteroid or life |
+| | Stack Panel On the side of the game | Make Multiples Lives |
+| Sound Effects|  |End of Game animation | 
+| Revise Help Screen | | Infinite World | 
+| | | Make Enter pause the game and restart |
+| | | Make Ctrl + S save | 
+| | | Make the difficulty level buttons work | 
+| | | | 
+| | | | 
+
+### Strategy
+Here are the restrictions for the time between the final release and our release candidate. "After the Release Candidate deadline, any features that are not complete must be removed from the code base, so carefully prioritize your work to ensure that core functionality is in place. Only bug fixing, visual polishing, and code commenting/cleanup are allowed for the Final Release." 
+
+The goal is, Sirs, to get as many as possible features "complete" before this deadline and then we'll have another two days for debugging. **What we produce can have bugs."" But we must produce as much as we can so we have a lot of material to work with between the RC and the FR.
