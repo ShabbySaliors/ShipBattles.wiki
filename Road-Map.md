@@ -81,6 +81,6 @@
 | Player HUD                          | A-Level  | Zachary  | Due |
 | Pause between levels                | A-Level  | Zachary  | Due |
 | Make Enter pause the game and restart | A-Level | Zachary | Due | 
-| Make Ctrl + S save | A-Level | Due |
+| Make Ctrl + S save | A-Level | Zachary | Due |
  
 
