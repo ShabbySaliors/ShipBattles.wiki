@@ -1,0 +1,21 @@
+- Fix the bug in high scores which doesn't let you use spaces (confirm the bug)
+- Improve the end of game animation
+  - Perhaps make a method which gets called that stops the game and then makes some more images appear on the screen, such as an explosion symbol with a GAME OVER in the middle of it. 
+- Give the player multiple Lives
+- Make collisions do something if they happen with an asteroid or life. 
+- Get the images to face in the direction of movement
+- Make the difficulty level buttons work
+- Get Words on the help screen which tell the player how to play the game.
+  - Include cheat mode, save load shortcuts, . . . everything possible to do in the game.
+- Get an infinitely scrolling world
+- Have the state of the game be displayed on the sideline in a stack panel.
+  - Number of lives
+  - Time of the level
+  - Number of Points
+  - What level you're on
+  - A Text box for updating the play of random info
+     - for example, we could scratch the extra window that pops up when the game is over and just hast some giant text tell the player that the game is over.
+    - We should also have this text box indicate when the player is in cheat mode
+- Make Enter pause the game and restart it.
+- Make Ctrl + S save.
+- Make an infinite world
