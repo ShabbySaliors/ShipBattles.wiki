@@ -21,4 +21,4 @@
 | 04/19/18 | Worked on integrating sound effects/music.                                            |  2.00 |
 | 04/20/18 | Continued work on sound integration.                                                  |  1.00 |
 | 04/20/18 | Team meeting.                                                                         |  0.50 |
-| -----    | Total Hours Worked:                                                                   | 28.50 |
+| -------- | Total Hours Worked:                                                                   | 28.50 |
