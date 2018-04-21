@@ -16,4 +16,9 @@
 | 04/13/18 | Team meeting                                                                          |  1.00 |
 | 04/14/18 | Updated graphics.                                                                     |  1.50 |
 | 04/16/18 | Overhauled Save/Load functionality/logic                                              |  2.00 |
-| -----    | Total Hours Worked:                                                                   | 22.00 |
+| 04/16/18 | Worked on Beta release requirements                                                   |  1.00 |
+| 04/18/18 | Looked for sound effects/music.                                                       |  2.00 |
+| 04/19/18 | Worked on integrating sound effects/music.                                            |  2.00 |
+| 04/20/18 | Continued work on sound integration.                                                  |  1.00 |
+| 04/20/18 | Team meeting.                                                                         |  0.50 |
+| -----    | Total Hours Worked:                                                                   | 28.50 |
