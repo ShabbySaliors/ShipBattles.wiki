@@ -27,4 +27,5 @@
 | 04/20/2018  | Wrote up the RC completion plan | 0.50 | 
 | 04/20/2018  | Meeting about the RC completion plan | 0.50 |
 | 04/20/2018  | Made the world infinite | 2.50 | 
- /----------  | Total | 37.28 |
+| 04/21/2018  | Tried to fix bug in infinite world -- No success | 0.5 |
+ /----------  | Total | 37.78 |
