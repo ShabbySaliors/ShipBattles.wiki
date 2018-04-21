@@ -26,5 +26,5 @@
 | 04/16/2018  | Timer Scoring, Helped with the Stack Panel, Played the Game, Worked on the Documents For Beta | 3.00 |
 | 04/20/2018  | Wrote up the RC completion plan | 0.50 | 
 | 04/20/2018  | Meeting about the RC completion plan | 0.50 |
-| 04/20/2018  | Make the world infinite | 3.00 | 
+| 04/20/2018  | Made the world infinite | 3.00 | 
 | /----------  | Total | 32.34 |
