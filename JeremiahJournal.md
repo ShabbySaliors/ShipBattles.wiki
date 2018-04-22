@@ -28,4 +28,5 @@
 | 04/20/2018  | Meeting about the RC completion plan | 0.50 |
 | 04/20/2018  | Made the world infinite | 2.50 | 
 | 04/21/2018  | Tried to fix bug in infinite world -- No success | 0.5 |
- /----------  | Total | 37.78 |
+| 04/22/2018  | Added asteroid collisions and extra lives. Fussed with game levels starting automatically higher when the 'easy' or 'hard' buttons are selected from the main menu | 0.75 | 
+ /----------  | Total | 38.53 |
