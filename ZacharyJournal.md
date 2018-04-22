@@ -16,4 +16,4 @@
 | 04/15/2018  | Worked on the High Score class | 180 |
 | 04/16/2018  | Finished work for Beta | 15 |
 | 04/20/2018  | Had a meeting | 30 |
-| 04/21/2018  | Did some work for Release Candidate | 135 |
+| 04/21/2018  | Did some work for Release Candidate | 165 |
