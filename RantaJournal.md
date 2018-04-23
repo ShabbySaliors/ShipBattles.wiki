@@ -21,4 +21,6 @@
 | 04/19/18 | Worked on integrating sound effects/music.                                            |  2.00 |
 | 04/20/18 | Continued work on sound integration.                                                  |  1.00 |
 | 04/20/18 | Team meeting.                                                                         |  0.50 |
-| -------- | Total Hours Worked:                                                                   | 28.50 |
+| 04/22/18 | Got Serialization tests to work.                                                      |  0.50 |
+| 04/22/18 | Worked on fixing Load/Save logic.                                                     |  3.00
+| -------- | Total Hours Worked:                                                                   | 32.00 |
