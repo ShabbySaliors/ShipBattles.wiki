@@ -64,9 +64,9 @@
 
 | Project Management | Type | Developer | Status |
 |--------------------|------|-----------|--------|
-| Release Candidate Push & Bug Report | Required | Jeremiah | Due |
+| Release Candidate Push & Bug Report | Required | Jeremiah | Complete |
 | Update Road Map        | Required | Rusty | Complete |
-| Screen Recording       | Required | Zachary | Due |
+| Screen Recording       | Required | Zachary | Complete |
 | Update README          | Required | All | Complete |
 | Update Journals        | Required | All | Complete |
 
