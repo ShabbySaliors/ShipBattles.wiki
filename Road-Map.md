@@ -81,7 +81,7 @@
 | Randomly Themed Game Graphics for different levels       | A-Level  | Rusty    | Incomplete |
 | Player HUD                          | A-Level  | Zachary  | Complete |
 | Pause between levels                | A-Level  | Zachary  | Complete |
-| Pause the game and restart | A-Level | Zachary | Complete | 
-| Make Ctrl + S save | A-Level | Zachary | Complete |
+| Pause the game and restart | A-Level | Zachary | Incomplete | 
+| Make pausing the game auto-save | A-Level | Zachary | Complete |
  
 
