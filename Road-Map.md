@@ -65,23 +65,23 @@
 | Project Management | Type | Developer | Status |
 |--------------------|------|-----------|--------|
 | Release Candidate Push & Bug Report | Required | Jeremiah | Due |
-| Update Road Map        | Required | Rusty | Due |
+| Update Road Map        | Required | Rusty | Complete |
 | Screen Recording       | Required | Zachary | Due |
-| Update README          | Required | All | Due |
-| Update Journals        | Required | All | Due |
+| Update README          | Required | All | Complete |
+| Update Journals        | Required | All | Complete |
 
 | Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-| Asteroid & Life Collisions          | B-Level  | Jeremiah | Due | 
-| Extra Lives                         | B-Level  | Jeremiah | Due |
-| Edgeless World Map                  | A-Level  | Jeremiah | Due | 
-| Make the difficulty level buttons work | A-Level | Jeremiah | Due |
-| Sound Effects/Music                 | B-Level  | Rusty    | Due |
-| Serialization                       | Required | Rusty    | Due |
-| Randomly Themed Game Graphics for different levels       | A-Level  | Rusty    | Due |
-| Player HUD                          | A-Level  | Zachary  | Due |
-| Pause between levels                | A-Level  | Zachary  | Due |
-| Pause the game and restart | A-Level | Zachary | Due | 
-| Make Ctrl + S save | A-Level | Zachary | Due |
+| Asteroid & Life Collisions          | B-Level  | Jeremiah | Complete | 
+| Extra Lives                         | B-Level  | Jeremiah | Complete |
+| Edgeless World Map                  | A-Level  | Jeremiah | Complete | 
+| Make the difficulty level buttons work | A-Level | Jeremiah | Complete |
+| Sound Effects/Music                 | B-Level  | Rusty    | Complete |
+| Serialization                       | Required | Rusty    | Complete |
+| Randomly Themed Game Graphics for different levels       | A-Level  | Rusty    | Incomplete |
+| Player HUD                          | A-Level  | Zachary  | Complete |
+| Pause between levels                | A-Level  | Zachary  | Complete |
+| Pause the game and restart | A-Level | Zachary | Complete | 
+| Make Ctrl + S save | A-Level | Zachary | Complete |
  
 
