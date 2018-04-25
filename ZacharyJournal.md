@@ -19,4 +19,4 @@
 | 04/21/2018  | Did some work for Release Candidate | 165 |
 | 04/23/2018  | Did some more work for Release Candidate | 150 |
 | 04/24/2018  | Did some work for Final Release | 180 |
-| 04/25/2018  | Did some more work for Final Release | 60 |
+| 04/25/2018  | Did some more work for Final Release | 120 |
