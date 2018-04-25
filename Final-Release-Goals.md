@@ -3,7 +3,6 @@
 - Make the playership invincible for the first few seconds
 - Update the StackPanel to indicate what level the player is on. (Perhaps not valid because is may not be a 'bug'?)
 - Have the StackPanel show the number of bases left to kill (Not a bug?)
-- Get the sounds to play on more consistently if possible
 - Anything else you run into
 #### Bugs that I've claimed 
 - Make the infinite world work in all directions
