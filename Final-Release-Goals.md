@@ -13,12 +13,18 @@
 - So we need to make an **absolute codefreeze** where all commits are agreed upon by every party. 
   - 6:00?
 - We should really try to get all of our code in early because we need to do a **"full round of testing"** according to Dr. Schaubs instructions
+- We have a **LOT of commenting** to do. Finish up the code early so we can start of this. (Or just be working on your code throughout the day). Everyone comments their own code. 
+  - Every file must have a header comment with a brief description of its contents.
+  - Every class must have a comment that describes its purpose
+  - Every instance variable must have a comment
+  - Every method (other than accessors / mutators) must have a header comment that describes what it does
 
 #### Finalization Work
 - Rusy 
 	- Road Map
+  - Go through and make sure that everything is commented.
 - Jeremiah 
 	- Game Specification
 - Zach 
-	- Video
-        - RoadMap
+  - Video
+  - RoadMap
