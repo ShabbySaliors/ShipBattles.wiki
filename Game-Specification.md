@@ -1,6 +1,14 @@
 # Project Description
 "Ship Battles" is a science-fiction themed top-down shooting game. "Top-down" means that the player will view the gaming world of Ship Battles from a directly overhead perspective. The player will control a ship on screen which can be used to explore the game world and attempt to destroy enemy ships and bases in order to progress to higher levels. 
 
+## Story
+You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defense is an aggressive offense, and you are that offense. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
+
+## Game Overview
+The player will start the game on the main screen where there will be options to start a new game, select a difficulty level, load a previously saved game, read the "Help" section (instructions on how to play the game), or look at the credits in the "About" section. The "Start" button will allow the player to start a new game with the difficulty he or she selected at the bottom of the screen ("Easy" is the default difficulty setting).
+
+The game screen will be centered on the player's simulated space ship which will be controlled using the WASD keys for movement and SPACEBAR for attacks. 'Q' will be used to pause/unpause the game while simultaneously saving the current state of the game. Movement can go in 8 distinct directions by pressing 'W' to go left, 'A' to go left, 'S' to go down, 'D' to go right, or by pressing adjacent directions to move diagonally. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
+
 ## Game Objects
 | Object | Description |
 |--------|-------------|
@@ -10,14 +18,6 @@
 | Asteroids | Floating rocks which can take a destroy the player's ship if it contacts them |
 | The player's ship | A ship which the player of the game controls to accomplish his mission |
 | Bullets | Objects which are shot from the player's ship and AI ships | 
-
-## Story
-You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defense is an aggressive offense, and you are that offense. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
-
-## Game Overview
-The player will start the game on the main screen where there will be options to start a new game, select a difficulty level, load a previously saved game, read the "Help" section (instructions on how to play the game), or look at the credits in the "About" section. The "Start" button will allow the player to start a new game with the difficulty he or she selected at the bottom of the screen ("Easy" is the default difficulty setting).
-
-The game screen will be centered on the player's simulated space ship which will be controlled using the WASD keys for movement and SPACEBAR for attacks. 'Q' will be used to pause/unpause the game while simultaneously saving the current state of the game. Movement can go in 8 distinct directions by pressing 'W' to go left, 'A' to go left, 'S' to go down, 'D' to go right, or by pressing adjacent directions to move diagonally. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
 ## Game Events
 - Game Start
