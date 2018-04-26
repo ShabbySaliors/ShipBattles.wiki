@@ -60,14 +60,18 @@ AIShip
 - 90% of the time the AIShip will move
 - 5% of the time the AIShip shoot
 - 5% of the time the AIShip will turn. It finds the relative direction of the PlayerShip and pionts in that direction.
+
 Asteroid
 - A random number chooses the next action that the Asteroid will perform each iteration of the game.
 - 95% of the time, the Asteroid moves in the direction of its current trajectory.
 - 5% of the time, the Asteroid turns and points in a randomly generated direction
+
 RepaitKit 
 - Identical movement to the Asteroid
+
 Base
 - No movement, no actions
+
 PlayerShip
 - Controlled by the WASD keys and the Spacebar
 - 'W' moves the ship upward
