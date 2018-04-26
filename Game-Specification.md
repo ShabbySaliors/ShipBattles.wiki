@@ -104,11 +104,13 @@ PlayerBullets
 Varied points
 - At the end of each level 1000 / number-of-seconds-the-level-took-to-complete is added to the score
 
-
+## Special Modes
+- To enter cheat mode, press 'C'. In this mode, the PlayerShip is indestructible
+- To save/pause the game, press 'Q'. To continue after pausing press 'Q' again. Or you could exit the game and come back later. To start where you left off, select 'Load' from the main menu. 
 ***
 
 
-# Video of Game
+## Video of Game
 
 [![Video](https://img.youtube.com/vi/tTCfbAWbhs8/0.jpg)](https://www.youtube.com/watch?v=tTCfbAWbhs8)
 
