@@ -35,5 +35,5 @@
 | 04/25/2018  | worked on debugging infinite world | 0.5 | 
 | 04/25/2018  | Brainstormed about Game Specifications design and AIship logic | 0.50 | 
 | 04/25/2018  | Fixed Infinite World, Fixed AIShip Logic, Make automatic cheat mode at beginning of each level | 1.50 | 
-| 04/25/2018  | Whatever I did since 7:30 | 2.5 | 
+| 04/25/2018  | Whatever I did since 7:30. Commented my code. Worked on the Game Specification. Helped with random finalization stuff | 2.5 | 
  /----------  | Total | 45.83 |
