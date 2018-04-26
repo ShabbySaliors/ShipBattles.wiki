@@ -54,17 +54,21 @@ The game screen will be centered on the player's simulated space ship which will
 - AIShip
   - Asteroids DO NOT destroy AIships. They are allowed to pass over each without any affects.
   - AIShips are destroyed whenever they are hit by friendly or unfriendly fire. 
-## Object Logic
+- PLayerBullet and normal Bullet
+  - Destroyed upon impact
+## Movement Logic
 AIShip
 - A random number chooses the next action that the AIShip will perform each iteration of the game.
 - 90% of the time the AIShip will move
 - 5% of the time the AIShip shoot
 - 5% of the time the AIShip will turn. It finds the relative direction of the PlayerShip and pionts in that direction.
+- With a speed of 1, the AIShip moves two graph units every iteration of the game. 
 
 Asteroid
 - A random number chooses the next action that the Asteroid will perform each iteration of the game.
 - 95% of the time, the Asteroid moves in the direction of its current trajectory.
 - 5% of the time, the Asteroid turns and points in a randomly generated direction
+- Speed of 1. Only moves one graph unit every iteration of the game.
 
 RepaitKit 
 - Identical movement to the Asteroid
@@ -80,6 +84,14 @@ PlayerShip
 - 'D' moves the ship rightward
 - A combination of those keys moves the ship in the combined direction (some diagonal). 
 - Spacebar shoots in the last/current direction of movement.
+- With a speed of 3, the player ship moves thrice the speed of the AIShips. And 150% of their bullet's speed. So you can outrun the enemies shots!
+
+Bullets
+- With a speed of 2, these objects cannot be run into by their shooters (AIShips) nor can they catch up with the player's ship. However, there are enough of them coming from various directions so that the PlayerShip still gets hit occasionally.
+
+PlayerBullets
+- With a speed of 5, these objects can catch up with anything!
+
 
 
 # Sketch of Gamescreen
