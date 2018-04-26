@@ -14,16 +14,22 @@
 ## Story
 You are Frontier Fighter for the United Space Defense Alliance (USDA). Your job is to protect the frontier colonies from the ever-present threat of hostile aliens who are bent on destroying all the USDA has worked so hard to build. The best defense is an aggressive offense, and you are that offense. You must single-handedly destroy enemy bases in nearby quadrants and keep safe all those who are under the protection of the USDA. 
 
-## Game Details
+## Game Overview
 The player will start the game on the main screen where there will be options to start a new game, select a difficulty level, load a previously saved game, read the "Help" section (instructions on how to play the game), or look at the credits in the "About" section. The "Start" button will allow the player to start a new game with the difficulty he or she selected at the bottom of the screen ("Easy" is the default difficulty setting).
 
 The game screen will be centered on the player's simulated space ship which will be controlled using the WASD keys for movement and SPACEBAR for attacks. 'Q' will be used to pause/unpause the game while simultaneously saving the current state of the game. Movement can go in 8 distinct directions by pressing 'W' to go left, 'A' to go left, 'S' to go down, 'D' to go right, or by pressing adjacent directions to move diagonally. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
-Scoring will work as follows:
-- (Constant1 * numberOfBasesDestroyed + Constant2 * numberOfShipsDestroyed + Constant3 * numberOfLivesRemaining)/timeTakenToCompleteLevel
-- Each level will give the player an increasingly higher number of points in addition to the above formula upon completion.
-
-Each level of gameplay will provide the player with several randomly placed enemy bases and ships (as mentioned above) to fight against and attempt to destroy. The player will have a limited number of "lives" or attempts to finish a level before ending in a game over screen. The game over screen will force the player to start an entirely new game.
+## Details
+### Game Events
+- Game Start
+  - When the game starts, all these objects are randomly placed on the screen.
+     - 5 AIships
+     - 3 Bases
+     - 4 Asteroids
+     - 2 Repair Kits
+  - The player is in cheat mode (i.e. indestructible) for the first 3 seconds.
+- Level up
+  - 
 
 # Sketch of Gamescreen
 ![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/blob/master/Images/Pencil-Sketch.png)
