@@ -22,5 +22,7 @@
 | 04/20/18 | Continued work on sound integration.                                                  |  1.00 |
 | 04/20/18 | Team meeting.                                                                         |  0.50 |
 | 04/22/18 | Got Serialization tests to work.                                                      |  0.50 |
-| 04/22/18 | Worked on fixing Load/Save logic.                                                     |  3.00
-| -------- | Total Hours Worked:                                                                   | 32.00 |
+| 04/22/18 | Worked on fixing Load/Save logic.                                                     |  3.00 |
+| 04/23/18 | Worked on Release Candidate requirements.                                             |  1.00 |
+| 04/25/18 | Worked on commenting code, added the game timer to the Load/Save logic, and worked on general Final Release requirements.                                                                                      |  4.00 |
+| -------- | Total Hours Worked:                                                                   | 37.00 |
