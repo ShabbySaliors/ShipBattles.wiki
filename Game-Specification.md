@@ -8,7 +8,7 @@
 | AI Spaceships | Moving spaceships which shoot at the players ship |
 | Repair Kits | Floating canisters in space which contain an extra life for you if you can get to them |
 | Asteroids | Floating rocks which can take a destroy the player's ship if it contacts them |
-| The player's ship | Obviously, this object is ship which the player of the game controls to accomplish his mission |
+| The player's ship | A ship which the player of the game controls to accomplish his mission |
 | Bullets | Objects which are shot from the player's ship and AI ships | 
 
 ## Story
@@ -54,7 +54,28 @@ The game screen will be centered on the player's simulated space ship which will
 - AIShip
   - Asteroids DO NOT destroy AIships. They are allowed to pass over each without any affects.
   - AIShips are destroyed whenever they are hit by friendly or unfriendly fire. 
-
+## Object Logic
+AIShip
+- A random number chooses the next action that the AIShip will perform each iteration of the game.
+- 90% of the time the AIShip will move
+- 5% of the time the AIShip shoot
+- 5% of the time the AIShip will turn. It finds the relative direction of the PlayerShip and pionts in that direction.
+Asteroid
+- A random number chooses the next action that the Asteroid will perform each iteration of the game.
+- 95% of the time, the Asteroid moves in the direction of its current trajectory.
+- 5% of the time, the Asteroid turns and points in a randomly generated direction
+RepaitKit 
+- Identical movement to the Asteroid
+Base
+- No movement, no actions
+PlayerShip
+- Controlled by the WASD keys and the Spacebar
+- 'W' moves the ship upward
+- 'A' moves the ship leftward 
+- 'S' moves the ship downward
+- 'D' moves the ship rightward
+- A combination of those keys moves the ship in the combined direction (some diagonal). 
+- Spacebar shoots in the last/current direction of movement.
 
 
 # Sketch of Gamescreen
