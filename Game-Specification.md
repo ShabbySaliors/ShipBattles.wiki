@@ -112,5 +112,5 @@ PlayerShip
 - "Edgeless" world map: allow the player to move in any direction without crashing into an edge, but instead wrap the world so that the player can continue moving in one direction ad infinitum.
 ## Bonus
 - Unlimited Levels
-- Have different graphics scenery randomly selected for each level  ** ---- Not Done **
+- Have different graphics scenery randomly selected for each level  **--- Not Done**
 
