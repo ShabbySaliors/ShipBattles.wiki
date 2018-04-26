@@ -30,4 +30,10 @@
 | 04/21/2018  | Tried to fix bug in infinite world -- No success | 0.5 |
 | 04/22/2018  | Added asteroid collisions and extra lives. Fussed with game levels starting automatically higher when the 'easy' or 'hard' buttons are selected from the main menu | 0.75 | 
 | 04/23/2018  | Got buttons working for Easy, Hard, and Medium. Worked on finishing up the RC | 0.8 |
- /----------  | Total | 39.33 |
+| 04/24/2018  | Worked on debugging infinite world | 1.00 |
+| 04/25/2018  | Wrote up a gameplan for finishing tonight | 0.50 | 
+| 04/25/2018  | worked on debugging infinite world | 0.5 | 
+| 04/25/2018  | Brainstormed about Game Specifications design and AIship logic | 0.50 | 
+| 04/25/2018  | Fixed Infinite World, Fixed AIShip Logic, Make automatic cheat mode at beginning of each level | 1.50 | 
+| 04/25/2018  | Whatever I did since 7:30 | 2.5 | 
+ /----------  | Total | 45.53 |
