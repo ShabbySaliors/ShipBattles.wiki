@@ -31,7 +31,8 @@ The game screen will be centered on the player's simulated space ship which will
   - When all the bases are destroyed the next level begins
   - For each successive level, one more object or each type (e.g. AIship) is loaded into the game. So at level 3, the game would start with 7 AIships
   - When each level begins, the player has three seconds where he cannot be destroyed. This is to allow him to get out of the way of any Asteroids which spawn very near him. 
-  - The timer is restarted at the beginning of each level
+  - The number of lives, or hit points, for the player if reset at the beginning of each level.
+  - The timer is restarted at the beginning of each level.
 - Game Over
   - If the PlayerShip gets destroyed, the game is over. 
   - The screen pauses at the last instant the game was live.
@@ -92,6 +93,19 @@ Bullets
 PlayerBullets
 - With a speed of 5, these objects can catch up with anything!
 
+## Points
+1 point 
+- A base being hit whether by friendly fire or not. Each base in total is worth 10 points
+- An AIShip's destruction
+
+3 points
+- for each extra hit point at the end of a level
+
+Varied points
+- At the end of each level 1000 / number-of-seconds-the-level-took-to-complete is added to the score
+
+
+***
 
 
 # Sketch of Gamescreen
