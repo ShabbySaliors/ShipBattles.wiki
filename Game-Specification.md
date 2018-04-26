@@ -4,7 +4,7 @@
 ## Game Objects
 | Object | Description |
 |--------|-------------|
-| Bases | Stationary objects which releases randomly generated bullets which can destroy the player's ship. |
+| Bases | Large stationary space constructions. The point of the game is to destroy these.|
 | AI Spaceships | Moving spaceships which shoot at the players ship |
 | Repair Kits | Floating canisters in space which contain an extra life for you if you can get to them |
 | Asteroids | Floating rocks which can take a destroy the player's ship if it contacts them |
