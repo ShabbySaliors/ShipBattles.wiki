@@ -19,8 +19,7 @@ The player will start the game on the main screen where there will be options to
 
 The game screen will be centered on the player's simulated space ship which will be controlled using the WASD keys for movement and SPACEBAR for attacks. 'Q' will be used to pause/unpause the game while simultaneously saving the current state of the game. Movement can go in 8 distinct directions by pressing 'W' to go left, 'A' to go left, 'S' to go down, 'D' to go right, or by pressing adjacent directions to move diagonally. Enemy ships will attempt to attack and destroy the player's ship before the player can destroy the enemy bases. The player wins once they have destroyed all enemy bases in a level.
 
-## Details
-### Game Events
+## Game Events
 - Game Start
   - When the game starts, all these objects are randomly placed on the screen.
      - 5 AIships
@@ -38,7 +37,8 @@ The game screen will be centered on the player's simulated space ship which will
   - The screen pauses at the last instant the game was live.
 - Get an Extra HitPoint
   - If the player collides with the RepairKit, then the player's ship takes the repair kit and ups its hit-points by one. Then when the player is hit, he does not automatically die. He merely looses one of his hit-points.  
-#### Destructions
+
+## Destructions
 - Base
   - Each time a bullet hits the base, the size of the base decreases by 4.
   - Once it reaches 0 the base is destroyed (it starts at 40).
@@ -48,8 +48,14 @@ The game screen will be centered on the player's simulated space ship which will
 - Asteroid 
   - The only way to asteroids to be destroyed is for them to run into the PlayerShip. And then it's life for life.
 - PlayerShip
-  - When . . .
-# To Be Finished Later. I'm Tired Right Now (11:54 pm, 04/25/2018)
+  - When the ship collides with a bullet, it looses a hit point. 
+  - If it collides with an asteroid, a hit point is lost and the asteroid is destroyed. 
+  - When the player looses all his hit points, the Playership is destroyed and the game is over.
+- AIShip
+  - Asteroids DO NOT destroy AIships. They are allowed to pass over each without any affects.
+  - AIShips are destroyed whenever they are hit by friendly or unfriendly fire. 
+
+
 
 # Sketch of Gamescreen
 ![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/blob/master/Images/Pencil-Sketch.png)
