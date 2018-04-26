@@ -139,4 +139,7 @@ Varied points
 ## Bonus
 - Unlimited Levels
 - Have different graphics scenery randomly selected for each level  **--- Not Done**
+## Extra
+- Ship points in direction of movement
+- Indestructibility for the first few seconds of each level
 
