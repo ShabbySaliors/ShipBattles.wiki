@@ -29,7 +29,27 @@ The game screen will be centered on the player's simulated space ship which will
      - 2 Repair Kits
   - The player is in cheat mode (i.e. indestructible) for the first 3 seconds.
 - Level up
-  - 
+  - When all the bases are destroyed the next level begins
+  - For each successive level, one more object or each type (e.g. AIship) is loaded into the game. So at level 3, the game would start with 7 AIships
+  - When each level begins, the player has three seconds where he cannot be destroyed. This is to allow him to get out of the way of any Asteroids which spawn very near him. 
+  - The timer is restarted at the beginning of each level
+- Game Over
+  - If the PlayerShip gets destroyed, the game is over. 
+  - The screen pauses at the last instant the game was live.
+- Get an Extra HitPoint
+  - If the player collides with the RepairKit, then the player's ship takes the repair kit and ups its hit-points by one. Then when the player is hit, he does not automatically die. He merely looses one of his hit-points.  
+#### Destructions
+- Base
+  - Each time a bullet hits the base, the size of the base decreases by 4.
+  - Once it reaches 0 the base is destroyed (it starts at 40).
+- RepairKit
+  - If a bullet hits the repair kit, then it is destroyed.
+  - If the PlayerShip collides with the RepairKit, then the kit is absorbed and therefore destroyed. 
+- Asteroid 
+  - The only way to asteroids to be destroyed is for them to run into the PlayerShip. And then it's life for life.
+- PlayerShip
+  - When . . .
+# To Be Finished Later. I'm Tired Right Now (11:54 pm, 04/25/2018)
 
 # Sketch of Gamescreen
 ![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/blob/master/Images/Pencil-Sketch.png)
