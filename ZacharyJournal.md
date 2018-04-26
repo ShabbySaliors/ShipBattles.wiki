@@ -1,5 +1,6 @@
 # **Zachary's Work Journal (ShipBattles)**
 
+TOTAL TIME: 31 hours 30 minutes
 
 | Date | Tasks | Time Spent (minutes) |
 |-------------|------------|------------|
@@ -20,5 +21,3 @@
 | 04/23/2018  | Did some more work for Release Candidate | 150 |
 | 04/24/2018  | Did some work for Final Release | 180 |
 | 04/25/2018  | Did some more work for Final Release | 385 |
-
-TOTAL TIME: 31 hours 30 minutes
