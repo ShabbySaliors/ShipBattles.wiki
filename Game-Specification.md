@@ -108,8 +108,9 @@ Varied points
 ***
 
 
-# Sketch of Gamescreen
-![ScreenShot](https://github.com/ShabbySaliors/ShipBattles/blob/master/Images/Pencil-Sketch.png)
+# Video of Game
+
+[![Video](https://img.youtube.com/vi/tTCfbAWbhs8/0.jpg)](https://www.youtube.com/watch?v=tTCfbAWbhs8)
 
 # Technical Aspects
 - Platform: Windows 10
